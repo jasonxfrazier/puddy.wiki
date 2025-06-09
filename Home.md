@@ -43,20 +43,20 @@ Whether you work with GPS tracks, flight paths, vessel movements, or any set of 
 
 ## 📚 Where Next?
 
-- **[API Reference](https://github.com/yourusername/puddy/wiki/API-Reference)**  
+- **[API Reference](https://github.com/jasonxfrazier/puddy/wiki/API-Reference)**  
   In-depth details for every function and class
 
-- **[How-To Guides](https://github.com/yourusername/puddy/wiki/How-To-Guides)**  
+- **[How-To Guides](https://github.com/jasonxfrazier/puddy/wiki/How-To-Guides)**  
   Common tasks: loading tricky data, using in Jupyter, advanced anomaly detection, and more
 
-- **[Troubleshooting](https://github.com/yourusername/puddy/wiki/Troubleshooting)**  
+- **[Troubleshooting](https://github.com/jasonxfrazier/puddy/wiki/Troubleshooting)**  
   Fix common errors and data quirks
 
 ---
 
 ## 🙋 Need Help?
 
-- Open an issue or discussion on [GitHub](https://github.com/yourusername/puddy)
+- Open an issue or discussion on [GitHub](https://github.com/jasonxfrazier/puddy)
 - Pull requests and suggestions are welcome!
 
 ---
