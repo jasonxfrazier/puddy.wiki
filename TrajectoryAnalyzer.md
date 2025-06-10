@@ -78,7 +78,7 @@ Invalid trajectories (containing NaN or inf) are dropped.
 ### train_anomaly_detector
 
 ```python
-train_anomaly_detector(method: str = "isolation_forest") -> None
+train_anomaly_detector(method: str = "isolation_forest", **kwargs) -> None
 ```
 
 Fits an anomaly detection model using the chosen method.
