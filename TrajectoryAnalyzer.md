@@ -122,13 +122,16 @@ Returns a DataFrame with each trajectory’s identifier and its normalcy score, 
 ### visualize_trajectories_sample
 
 ```python
+# gets bottom 20%
+threshold = np.percentile(scores, 20)
+
 visualize_trajectories_sample(
-    trajectories: List[NormalizedTrajectory],
-    scores: np.ndarray,
-    normal_sample: int = 10,
-    show_all_anomalies: bool = True,
-    threshold: float = 0.2,
-) -> Tuple[plt.Figure, plt.Axes]
+    analyzer.collection.trajectories,
+    scores,
+    normal_sample=20,
+    show_all_anomalies=True,
+    threshold=threshold 
+)
 ```
 
 Plots a random sample of normal trajectories and (optionally) all anomalies, colored by their normalcy score in 3D.
